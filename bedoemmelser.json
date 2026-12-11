@@ -24,6 +24,12 @@
       "forfatter": "Viktor Frankl",
       "sider": 165,
       "bedoemmelser": { "Gustav": 2.5, "Julius": 4, "Adam": 3.5, "Frederik": 3, "Jakob": 3, "Mathias": 1.5, "Oliver": 3, "Philip": 2.75 }
+    },
+    {
+      "titel": "Brave New World",
+      "forfatter": "Aldous Huxley",
+      "sider": 288,
+      "bedoemmelser": { "Gustav": 3.25, "Julius": 3.25, "Frederik": 4, "Jakob": 2.5, "Mathias": 3.5, "Oliver": 2.5, "Philip": 4 }
     }
   ]
 }
